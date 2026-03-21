@@ -1,1 +1,2 @@
 # T
+Полный цикл обучения логрега и бустинга в файле t_intensiv_logreg_boosting_and_feature_selection_levushkin_vladimir
